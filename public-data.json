@@ -1217,6 +1217,112 @@
           "uid": ""
         }
       ]
+    },
+    {
+      "id": "perfect-storm-1",
+      "name": "Storm is…",
+      "ko": "",
+      "album": "PERFECT STORM",
+      "date": "2026-11-16",
+      "lang": "",
+      "track": "1",
+      "url": "",
+      "color": "#e8d9c5",
+      "cover": "",
+      "hasFanchant": false,
+      "lyrics": [],
+      "chants": [],
+      "segments": []
+    },
+    {
+      "id": "perfect-storm-2",
+      "name": "Angel Bite",
+      "ko": "",
+      "album": "PERFECT STORM",
+      "date": "2026-11-16",
+      "lang": "",
+      "track": "2",
+      "url": "",
+      "color": "#e8d9c5",
+      "cover": "",
+      "hasFanchant": false,
+      "lyrics": [],
+      "chants": [],
+      "segments": []
+    },
+    {
+      "id": "perfect-storm-3",
+      "name": "Higher Love",
+      "ko": "",
+      "album": "PERFECT STORM",
+      "date": "2026-11-16",
+      "lang": "",
+      "track": "3",
+      "url": "",
+      "color": "#e8d9c5",
+      "cover": "",
+      "hasFanchant": false,
+      "lyrics": [],
+      "chants": [],
+      "segments": []
+    },
+    {
+      "id": "perfect-storm-4",
+      "name": "Sweetest Escape",
+      "ko": "",
+      "album": "PERFECT STORM",
+      "date": "2026-11-16",
+      "lang": "",
+      "track": "4",
+      "url": "",
+      "color": "#e8d9c5",
+      "cover": "",
+      "hasFanchant": false,
+      "lyrics": [],
+      "chants": [],
+      "segments": []
+    },
+    {
+      "id": "perfect-storm-5",
+      "name": "Touch the Sky",
+      "ko": "",
+      "album": "PERFECT STORM",
+      "date": "2026-11-16",
+      "lang": "",
+      "track": "5",
+      "url": "",
+      "color": "#e8d9c5",
+      "cover": "",
+      "hasFanchant": false,
+      "lyrics": [],
+      "chants": [],
+      "segments": []
+    },
+    {
+      "id": "perfect-storm-6",
+      "name": "Hate It or Love It",
+      "ko": "",
+      "album": "PERFECT STORM",
+      "date": "2026-11-16",
+      "lang": "",
+      "track": "6",
+      "url": "",
+      "color": "#e8d9c5",
+      "cover": "",
+      "hasFanchant": false,
+      "lyrics": [],
+      "chants": [],
+      "segments": []
+    }
+  ],
+  "albums": [
+    {
+      "name": "The Chaos Chapter: FREEZE",
+      "date": "2021-05-31"
+    },
+    {
+      "name": "PERFECT STORM",
+      "date": "2026-11-16"
     }
   ]
 }

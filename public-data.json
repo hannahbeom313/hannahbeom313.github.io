@@ -4036,5 +4036,35 @@
       "cover": ""
     }
   ],
-  "memberships": []
+  "memberships": [],
+  "site": {
+    "name": "Hannah's Lyrics World ♡",
+    "subtitle": "TOMORROW X TOGETHER 繁體中文歌曲資料庫",
+    "footer": "Made with love by Hannah ♡ · 非官方粉絲網站",
+    "hero": "Every lyric,\nour tomorrow.",
+    "welcome": "在旋律裡，收藏我們相遇的每一刻。",
+    "about": "Hannah 製作的非官方 TXT 歌曲收藏館",
+    "rights": "引用請註明完整出處，未經許可請勿搬運。",
+    "credit": "中文翻譯與整理：Hannah ♡ @hannahbeom_313",
+    "copyCredit": "中文翻譯：Hannah ♡ @hannahbeom_313 | https://hannahbeom313.github.io/",
+    "watermark": "@hannahbeom_313 ♡",
+    "lyricMode": "3",
+    "opacity": 13,
+    "interval": 6,
+    "copy": true,
+    "visual": true,
+    "block": false,
+    "instagram": "hannahbeom_313",
+    "building": "漢娜努力施工中！請稍等！",
+    "announcements": [
+      {
+        "title": "最新公告",
+        "body": "歡迎來到 Hannah’s Lyrics World ♡",
+        "enabled": true,
+        "pin": true,
+        "start": "",
+        "end": ""
+      }
+    ]
+  }
 }

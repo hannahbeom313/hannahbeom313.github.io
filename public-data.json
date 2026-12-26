@@ -8262,6 +8262,11 @@
   ],
   "memberships": [],
   "site": {
+    "snowEnabled491": true,
+    "snowDensity491": "light",
+    "snowArea491": "header",
+    "snowStart491": "2026-12-01",
+    "snowEnd491": "2027-02-28",
     "name": "Hannah's Lyrics World ♡",
     "subtitle": "TOMORROW X TOGETHER 繁體中文歌曲資料庫",
     "footer": "Made with love by Hannah ♡ · 非官方粉絲網站",

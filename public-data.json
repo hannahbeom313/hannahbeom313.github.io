@@ -8140,5 +8140,134 @@
         "end": ""
       }
     ]
+  },
+  "tours": {
+    "global": [
+      {
+        "name": "Storm is..",
+        "note": "Intro",
+        "id": "perfect-storm-1"
+      },
+      {
+        "name": "Take Me to Nirvana (feat. Vinida Weng)",
+        "note": "",
+        "id": "7th-year-3"
+      },
+      {
+        "name": "Setsuna Hanabi",
+        "note": "",
+        "id": ""
+      },
+      {
+        "name": "Bed of Thorns",
+        "note": "",
+        "id": "7th-year-1"
+      },
+      {
+        "name": "Dream of Mine",
+        "note": "",
+        "id": "7th-year-6"
+      },
+      {
+        "name": "Stick With You",
+        "note": "Intro",
+        "id": "7th-year-2"
+      },
+      {
+        "name": "Hate It or Love It",
+        "note": "VCR 1 後",
+        "id": "perfect-storm-6"
+      },
+      {
+        "name": "Tinnitus (Wanna be a rock)",
+        "note": "",
+        "id": ""
+      },
+      {
+        "name": "The Killa",
+        "note": "SOOBIN、YEONJUN",
+        "id": ""
+      },
+      {
+        "name": "Quarter Life",
+        "note": "BEOMGYU、TAEHYUN、HUENINGKAI",
+        "id": ""
+      },
+      {
+        "name": "Thursday's Child Has Far To Go",
+        "note": "",
+        "id": ""
+      },
+      {
+        "name": "Sweetest Escape",
+        "note": "YEONJUN、TAEHYUN、HUENINGKAI",
+        "id": "perfect-storm-4"
+      },
+      {
+        "name": "Touch the Sky",
+        "note": "SOOBIN、BEOMGYU",
+        "id": "perfect-storm-5"
+      },
+      {
+        "name": "So What",
+        "note": "",
+        "id": "7th-year-4"
+      },
+      {
+        "name": "Higher Love",
+        "note": "",
+        "id": "perfect-storm-3"
+      },
+      {
+        "name": "Ice Cream",
+        "note": "VCR 2 後；YEONJUN",
+        "id": ""
+      },
+      {
+        "name": "Fxxking Star",
+        "note": "YEONJUN",
+        "id": ""
+      },
+      {
+        "name": "Beautiful Strangers",
+        "note": "VCR 3 後；Intro",
+        "id": ""
+      },
+      {
+        "name": "Deja Vu",
+        "note": "",
+        "id": ""
+      },
+      {
+        "name": "Sugar Rush Ride",
+        "note": "Talking 後",
+        "id": ""
+      },
+      {
+        "name": "Good Boy Gone Bad",
+        "note": "",
+        "id": ""
+      },
+      {
+        "name": "0X1=LOVESONG",
+        "note": "",
+        "id": "0x1-lovesong"
+      },
+      {
+        "name": "Run Away",
+        "note": "Talking 後",
+        "id": ""
+      },
+      {
+        "name": "Angel Bite",
+        "note": "VCR 4 後",
+        "id": "perfect-storm-2"
+      },
+      {
+        "name": "Crown",
+        "note": "VCR 5 後",
+        "id": ""
+      }
+    ]
   }
 }

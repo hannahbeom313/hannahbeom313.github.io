@@ -8262,7 +8262,11 @@
   ],
   "memberships": [],
   "site": {
-    "snowEnabled491": true,
+    "themeUnified494": true,
+    "festival492": "snow",
+    "festivalStart492": "2026-12-26",
+    "festivalEnd492": "2027-02-28",
+    "snowEnabled491": false,
     "snowDensity491": "light",
     "snowArea491": "header",
     "snowStart491": "2026-12-01",

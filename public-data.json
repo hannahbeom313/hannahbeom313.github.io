@@ -8419,5 +8419,1595 @@
         "id": ""
       }
     ]
+  },
+  "albumCatalog": {
+    "The Dream Chapter: STAR": [
+      {
+        "id": "star-1",
+        "name": "Blue Orangeade",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2019-03-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "crown",
+        "name": "CROWN",
+        "ko": "어느날 머리에서 뿔이 자랐다",
+        "track": 2,
+        "isTitle": true,
+        "date": "2019-03-04",
+        "lang": "韓文",
+        "hasFanchant": true
+      },
+      {
+        "id": "star-3",
+        "name": "Our Summer",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2019-03-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "star-4",
+        "name": "Cat & Dog",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2019-03-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "star-5",
+        "name": "Nap of a star",
+        "ko": "별의 낮잠",
+        "track": 5,
+        "isTitle": false,
+        "date": "2019-03-04",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "The Dream Chapter: MAGIC": [
+      {
+        "id": "magic-1",
+        "name": "New Rules",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2019-10-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "run-away",
+        "name": "Run Away",
+        "ko": "9와 4분의 3 승강장에서 너를 기다려",
+        "track": 2,
+        "isTitle": true,
+        "date": "2019-10-21",
+        "lang": "韓文",
+        "hasFanchant": true
+      },
+      {
+        "id": "magic-3",
+        "name": "Roller Coaster",
+        "ko": "간지러워",
+        "track": 3,
+        "isTitle": false,
+        "date": "2019-10-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "magic-4",
+        "name": "Poppin' Star",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2019-10-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "magic-5",
+        "name": "Can't We Just Leave The Monster Alive?",
+        "ko": "그냥 괴물을 살려두면 안 되는 걸까",
+        "track": 5,
+        "isTitle": false,
+        "date": "2019-10-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "magic-6",
+        "name": "Magic Island",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2019-10-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "magic-7",
+        "name": "20cm",
+        "ko": "",
+        "track": 7,
+        "isTitle": false,
+        "date": "2019-10-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "magic-8",
+        "name": "Angel Or Devil",
+        "ko": "",
+        "track": 8,
+        "isTitle": false,
+        "date": "2019-10-21",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "minisode1 : Blue Hour": [
+      {
+        "id": "blue-hour-1",
+        "name": "Ghosting",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2020-10-26",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "blue-hour",
+        "name": "Blue Hour",
+        "ko": "5시 53분의 하늘에서 발견한 너와 나",
+        "track": 2,
+        "isTitle": false,
+        "date": "2020-10-26",
+        "lang": "韓文",
+        "hasFanchant": true
+      },
+      {
+        "id": "blue-hour-3",
+        "name": "We Lost The Summer",
+        "ko": "날씨를 잃어버렸어",
+        "track": 3,
+        "isTitle": false,
+        "date": "2020-10-26",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "blue-hour-4",
+        "name": "Wishlist",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2020-10-26",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "blue-hour-5",
+        "name": "Way Home",
+        "ko": "하굣길",
+        "track": 5,
+        "isTitle": false,
+        "date": "2020-10-26",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "The Chaos Chapter: FREEZE": [
+      {
+        "id": "freeze-1",
+        "name": "Anti-Romantic",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "0x1-lovesong",
+        "name": "0X1=LOVESONG (I Know I Love You)",
+        "ko": "",
+        "track": 2,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "韓文",
+        "hasFanchant": true
+      },
+      {
+        "id": "freeze-3",
+        "name": "Magic",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-4",
+        "name": "Ice Cream",
+        "ko": "소악행",
+        "track": 4,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-5",
+        "name": "What if I had been that PUMA",
+        "ko": "밸런스 게임",
+        "track": 5,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-6",
+        "name": "No Rules",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-7",
+        "name": "Dear Sputnik",
+        "ko": "디어 스푸트니크",
+        "track": 7,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-8",
+        "name": "Frost",
+        "ko": "",
+        "track": 8,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "PERFECT STORM": [
+      {
+        "id": "perfect-storm-1",
+        "name": "Storm is…",
+        "ko": "지금까지와는 다른 무언가가 필요해",
+        "track": 1,
+        "isTitle": false,
+        "date": "2026-11-16",
+        "lang": "韓文",
+        "hasFanchant": false
+      },
+      {
+        "id": "perfect-storm-2",
+        "name": "Angel Bite",
+        "ko": "",
+        "track": 2,
+        "isTitle": true,
+        "date": "2026-11-16",
+        "lang": "韓文",
+        "hasFanchant": true
+      },
+      {
+        "id": "perfect-storm-3",
+        "name": "Higher Love",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2026-11-16",
+        "lang": "英文",
+        "hasFanchant": false
+      },
+      {
+        "id": "perfect-storm-4",
+        "name": "Sweetest Escape",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2026-11-16",
+        "lang": "韓文",
+        "hasFanchant": true
+      },
+      {
+        "id": "perfect-storm-5",
+        "name": "Touch the Sky",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2026-11-16",
+        "lang": "韓文",
+        "hasFanchant": false
+      },
+      {
+        "id": "perfect-storm-6",
+        "name": "Hate It or Love It",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2026-11-16",
+        "lang": "韓文",
+        "hasFanchant": false
+      }
+    ],
+    "The Dream Chapter: ETERNITY": [
+      {
+        "id": "eternity-1",
+        "name": "Drama",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2020-05-18",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "eternity-2",
+        "name": "Can't You See Me?",
+        "ko": "세계가 불타버린 밤, 우린…",
+        "track": 2,
+        "isTitle": false,
+        "date": "2020-05-18",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "eternity-3",
+        "name": "Fairy of Shampoo",
+        "ko": "샴푸의 요정",
+        "track": 3,
+        "isTitle": false,
+        "date": "2020-05-18",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "eternity-4",
+        "name": "Maze in the Mirror",
+        "ko": "거울 속의 미로",
+        "track": 4,
+        "isTitle": false,
+        "date": "2020-05-18",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "eternity-5",
+        "name": "PUMA",
+        "ko": "동물원을 빠져나온 퓨마",
+        "track": 5,
+        "isTitle": false,
+        "date": "2020-05-18",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "eternity-6",
+        "name": "Eternally",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2020-05-18",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "The Chaos Chapter: FIGHT OR ESCAPE": [
+      {
+        "id": "fight-or-escape-1",
+        "name": "LO$ER=LO♡ER",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2021-08-17",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-1",
+        "name": "Anti-Romantic",
+        "ko": "",
+        "track": 2,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "0x1-lovesong",
+        "name": "0X1=LOVESONG (I Know I Love You)",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "韓文",
+        "hasFanchant": true
+      },
+      {
+        "id": "freeze-3",
+        "name": "Magic",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-4",
+        "name": "Ice Cream",
+        "ko": "소악행",
+        "track": 5,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-5",
+        "name": "What if I had been that PUMA",
+        "ko": "밸런스 게임",
+        "track": 6,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-6",
+        "name": "No Rules",
+        "ko": "",
+        "track": 7,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "fight-or-escape-8",
+        "name": "MOA Diary (Dubaddu Wari Wari)",
+        "ko": "교환일기 (두밧두 와리와리)",
+        "track": 8,
+        "isTitle": false,
+        "date": "2021-08-17",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-7",
+        "name": "Dear Sputnik",
+        "ko": "디어 스푸트니크",
+        "track": 9,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-8",
+        "name": "Frost",
+        "ko": "",
+        "track": 10,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "fight-or-escape-11",
+        "name": "0X1=LOVESONG (Emocore Mix)",
+        "ko": "",
+        "track": 11,
+        "isTitle": false,
+        "date": "2021-08-17",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "minisode 2: Thursday's Child": [
+      {
+        "id": "thursdays-child-1",
+        "name": "Opening Sequence",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2022-05-09",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "thursdays-child-2",
+        "name": "Good Boy Gone Bad",
+        "ko": "",
+        "track": 2,
+        "isTitle": false,
+        "date": "2022-05-09",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "thursdays-child-3",
+        "name": "Trust Fund Baby",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2022-05-09",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "thursdays-child-4",
+        "name": "Lonely Boy (The tattoo on my ring finger)",
+        "ko": "네 번째 손가락 위 타투",
+        "track": 4,
+        "isTitle": false,
+        "date": "2022-05-09",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "thursdays-child-5",
+        "name": "Thursday's Child Has Far To Go",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2022-05-09",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "The Name Chapter: TEMPTATION": [
+      {
+        "id": "temptation-1",
+        "name": "Devil by the Window",
+        "ko": "자정의 창가에서 만난 악마의 목소리는 달콤했다",
+        "track": 1,
+        "isTitle": false,
+        "date": "2023-01-27",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "temptation-2",
+        "name": "Sugar Rush Ride",
+        "ko": "",
+        "track": 2,
+        "isTitle": true,
+        "date": "2023-01-27",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "temptation-3",
+        "name": "Happy Fools (feat. Coi Leray)",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2023-01-27",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "temptation-4",
+        "name": "Tinnitus (Wanna be a rock)",
+        "ko": "돌멩이가 되고 싶어",
+        "track": 4,
+        "isTitle": false,
+        "date": "2023-01-27",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "temptation-5",
+        "name": "Farewell, Neverland",
+        "ko": "네버랜드를 떠나며",
+        "track": 5,
+        "isTitle": false,
+        "date": "2023-01-27",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "The Name Chapter: FREEFALL": [
+      {
+        "id": "freefall-1",
+        "name": "Growing Pain",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2023-10-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freefall-2",
+        "name": "Chasing That Feeling",
+        "ko": "",
+        "track": 2,
+        "isTitle": true,
+        "date": "2023-10-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freefall-3",
+        "name": "Back for More (TXT Ver.)",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2023-10-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freefall-4",
+        "name": "Dreamer",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2023-10-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freefall-5",
+        "name": "Deep Down",
+        "ko": "머리에 솟아난 뿔은 나의 왕관이었다",
+        "track": 5,
+        "isTitle": false,
+        "date": "2023-10-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freefall-6",
+        "name": "Happily Ever After",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2023-10-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freefall-7",
+        "name": "Skipping Stones",
+        "ko": "물수제비",
+        "track": 7,
+        "isTitle": false,
+        "date": "2023-10-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freefall-8",
+        "name": "Blue Spring",
+        "ko": "",
+        "track": 8,
+        "isTitle": false,
+        "date": "2023-10-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freefall-9",
+        "name": "Do It Like That",
+        "ko": "",
+        "track": 9,
+        "isTitle": false,
+        "date": "2023-10-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freefall-10",
+        "name": "Chasing That Feeling (English Ver.)",
+        "ko": "",
+        "track": 10,
+        "isTitle": false,
+        "date": "2023-10-13",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "minisode 3: TOMORROW": [
+      {
+        "id": "tomorrow-1",
+        "name": "I'll See You There Tomorrow",
+        "ko": "내일에서 기다릴게",
+        "track": 1,
+        "isTitle": false,
+        "date": "2024-04-01",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "tomorrow-2",
+        "name": "- --- -- --- .-. .-. --- .--",
+        "ko": "",
+        "track": 2,
+        "isTitle": false,
+        "date": "2024-04-01",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "tomorrow-3",
+        "name": "Deja Vu",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2024-04-01",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "tomorrow-4",
+        "name": "Miracle",
+        "ko": "기적은 너와 내가 함께하는 순간마다 일어나고 있어",
+        "track": 4,
+        "isTitle": false,
+        "date": "2024-04-01",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "tomorrow-5",
+        "name": "The Killa (I Belong to You)",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2024-04-01",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "tomorrow-6",
+        "name": "Quarter Life",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2024-04-01",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "tomorrow-7",
+        "name": "Deja Vu (Anemoia Remix)",
+        "ko": "",
+        "track": 7,
+        "isTitle": false,
+        "date": "2024-04-01",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "The Star Chapter: SANCTUARY": [
+      {
+        "id": "sanctuary-1",
+        "name": "Heaven",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2024-11-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-2",
+        "name": "Over The Moon",
+        "ko": "",
+        "track": 2,
+        "isTitle": true,
+        "date": "2024-11-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-3",
+        "name": "Danger",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2024-11-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-4",
+        "name": "Resist (Not Gonna Run Away)",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2024-11-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-5",
+        "name": "Forty One Winks",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2024-11-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-6",
+        "name": "Higher Than Heaven",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2024-11-04",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "The Star Chapter: TOGETHER": [
+      {
+        "id": "together-1",
+        "name": "Upside Down Kiss",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2025-07-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "together-2",
+        "name": "Beautiful Strangers",
+        "ko": "",
+        "track": 2,
+        "isTitle": true,
+        "date": "2025-07-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "together-3",
+        "name": "Ghost Girl",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2025-07-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "together-4",
+        "name": "Sunday Driver",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2025-07-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "together-5",
+        "name": "Dance With You",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2025-07-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "together-6",
+        "name": "Take My Half",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2025-07-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "together-7",
+        "name": "Bird of Night",
+        "ko": "",
+        "track": 7,
+        "isTitle": false,
+        "date": "2025-07-21",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "together-8",
+        "name": "Song of the Stars",
+        "ko": "별의 노래",
+        "track": 8,
+        "isTitle": false,
+        "date": "2025-07-21",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "7TH YEAR: A Moment of Stillness in the Thorns": [
+      {
+        "id": "7th-year-1",
+        "name": "Bed of Thorns",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2026-04-13",
+        "lang": "韓文",
+        "hasFanchant": false
+      },
+      {
+        "id": "7th-year-2",
+        "name": "Stick With You",
+        "ko": "하루에 하루만 더",
+        "track": 2,
+        "isTitle": true,
+        "date": "2026-04-13",
+        "lang": "韓文",
+        "hasFanchant": false
+      },
+      {
+        "id": "7th-year-3",
+        "name": "Take Me to Nirvana (feat. Vinida Weng)",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2026-04-13",
+        "lang": "韓文",
+        "hasFanchant": false
+      },
+      {
+        "id": "7th-year-4",
+        "name": "So What",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2026-04-13",
+        "lang": "韓文",
+        "hasFanchant": true
+      },
+      {
+        "id": "7th-year-5",
+        "name": "21st Century Romance",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2026-04-13",
+        "lang": "韓文",
+        "hasFanchant": false
+      },
+      {
+        "id": "7th-year-6",
+        "name": "Dream of Mine",
+        "ko": "다음의 다음",
+        "track": 6,
+        "isTitle": false,
+        "date": "2026-04-13",
+        "lang": "韓文",
+        "hasFanchant": false
+      }
+    ],
+    "Cat & Dog (English Version)": [
+      {
+        "id": "cat-dog-en-1",
+        "name": "Cat & Dog (English Version)",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2019-05-03",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "Your Light (OST)": [
+      {
+        "id": "your-light-1",
+        "name": "Your Light",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2020-11-24",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "Love Sight (OST)": [
+      {
+        "id": "love-sight-1",
+        "name": "Love Sight",
+        "ko": "널 보면 시간이 멈춰 어느 순간에도",
+        "track": 1,
+        "isTitle": false,
+        "date": "2021-05-24",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "0X1=LOVESONG (feat. MOD SUN)": [
+      {
+        "id": "mod-sun-1",
+        "name": "0X1=LOVESONG (feat. MOD SUN)",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2021-09-10",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "EYES (OST)": [
+      {
+        "id": "eyes-1",
+        "name": "EYES",
+        "ko": "감은 눈을 떠봐",
+        "track": 1,
+        "isTitle": false,
+        "date": "2021-11-04",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "Sweet Dreams (2021)": [
+      {
+        "id": "sweet-dreams-2021-1",
+        "name": "Sweet Dreams",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2021-12-24",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "Valley of Lies": [
+      {
+        "id": "valley-of-lies-1",
+        "name": "Valley of Lies",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2022-07-22",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "Free Falling": [
+      {
+        "id": "free-falling-1",
+        "name": "Free Falling",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2022-09-19",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "Goodbye Now": [
+      {
+        "id": "goodbye-now-1",
+        "name": "Goodbye Now",
+        "ko": "이젠 안녕",
+        "track": 1,
+        "isTitle": false,
+        "date": "2023-02-22",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "Back for More (More Edition)": [
+      {
+        "id": "back-for-more-1",
+        "name": "Back for More",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2023-09-18",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "back-for-more-2",
+        "name": "Back for More (Performance Ver.)",
+        "ko": "",
+        "track": 2,
+        "isTitle": false,
+        "date": "2023-09-18",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "freefall-3",
+        "name": "Back for More (TXT Ver.)",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2023-10-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "back-for-more-4",
+        "name": "Back for More (House Remix)",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2023-09-18",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "back-for-more-5",
+        "name": "Back for More (Afrobeats Remix)",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2023-09-18",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "Open Always Wins": [
+      {
+        "id": "open-always-wins-1",
+        "name": "Open Always Wins",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2024-07-17",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "SANCTUARY (Expanded Edition)": [
+      {
+        "id": "sanctuary-1",
+        "name": "Heaven",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2024-11-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-2",
+        "name": "Over The Moon",
+        "ko": "",
+        "track": 2,
+        "isTitle": true,
+        "date": "2024-11-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-3",
+        "name": "Danger",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2024-11-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-4",
+        "name": "Resist (Not Gonna Run Away)",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2024-11-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-5",
+        "name": "Forty One Winks",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2024-11-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-6",
+        "name": "Higher Than Heaven",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2024-11-04",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-expanded-7",
+        "name": "Over The Moon (English Ver.)",
+        "ko": "",
+        "track": 7,
+        "isTitle": false,
+        "date": "2024-11-09",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-expanded-8",
+        "name": "Over The Moon (Deep House Remix)",
+        "ko": "",
+        "track": 8,
+        "isTitle": false,
+        "date": "2024-11-09",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-expanded-9",
+        "name": "Over The Moon (R&B Remix)",
+        "ko": "",
+        "track": 9,
+        "isTitle": false,
+        "date": "2024-11-09",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "sanctuary-expanded-10",
+        "name": "Over The Moon (Rock Remix)",
+        "ko": "",
+        "track": 10,
+        "isTitle": false,
+        "date": "2024-11-09",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "Love Language": [
+      {
+        "id": "love-language-1",
+        "name": "Love Language",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2025-05-02",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "When The Day Comes (OST)": [
+      {
+        "id": "when-the-day-comes-1",
+        "name": "When The Day Comes",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2025-05-11",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "YEONJUN - NO LABELS: PART 02": [
+      {
+        "id": "no-labels-2-1",
+        "name": "Vanilla",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2026-07-10",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "no-labels-2-2",
+        "name": "Ice Cream",
+        "ko": "",
+        "track": 2,
+        "isTitle": true,
+        "date": "2026-07-10",
+        "lang": "韓文",
+        "hasFanchant": false
+      },
+      {
+        "id": "no-labels-2-3",
+        "name": "Baby Wassup?",
+        "ko": "조금 서툴러도 다시",
+        "track": 3,
+        "isTitle": false,
+        "date": "2026-07-10",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "no-labels-2-4",
+        "name": "No More Disco",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2026-07-10",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "no-labels-2-5",
+        "name": "Fxxking Star",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2026-07-10",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "no-labels-2-6",
+        "name": "Long Way Long Ride",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2026-07-10",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "Sweet Dreams (2026)": [
+      {
+        "id": "sweet-dreams-2026-1",
+        "name": "Sweet Dreams",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2026-11-30",
+        "lang": "韓文",
+        "hasFanchant": false
+      }
+    ],
+    "YEONJUN's Mixtape: GGUM": [
+      {
+        "id": "ggum-1",
+        "name": "GGUM",
+        "ko": "껌",
+        "track": 1,
+        "isTitle": true,
+        "date": "2024-09-19",
+        "lang": "韓文",
+        "hasFanchant": false
+      }
+    ],
+    "BEOMGYU's Mixtape: Panic": [
+      {
+        "id": "panic-1",
+        "name": "Panic",
+        "ko": "",
+        "track": 1,
+        "isTitle": true,
+        "date": "2025-03-27",
+        "lang": "韓文",
+        "hasFanchant": false
+      }
+    ],
+    "NO LABELS: PART 01": [
+      {
+        "id": "no-labels-1-1",
+        "name": "Talk to You",
+        "ko": "",
+        "track": 1,
+        "isTitle": true,
+        "date": "2025-11-07",
+        "lang": "韓文",
+        "hasFanchant": false
+      },
+      {
+        "id": "no-labels-1-2",
+        "name": "Forever",
+        "ko": "",
+        "track": 2,
+        "isTitle": false,
+        "date": "2025-11-07",
+        "lang": "韓文",
+        "hasFanchant": false
+      },
+      {
+        "id": "no-labels-1-3",
+        "name": "Let Me Tell You (feat. Daniela of KATSEYE)",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2025-11-07",
+        "lang": "韓文",
+        "hasFanchant": false
+      },
+      {
+        "id": "no-labels-1-4",
+        "name": "Do It",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2025-11-07",
+        "lang": "韓文",
+        "hasFanchant": false
+      },
+      {
+        "id": "no-labels-1-5",
+        "name": "Nothin' 'Bout Me",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2025-11-07",
+        "lang": "韓文",
+        "hasFanchant": false
+      },
+      {
+        "id": "no-labels-1-6",
+        "name": "Coma",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2025-11-07",
+        "lang": "韓文",
+        "hasFanchant": false
+      }
+    ],
+    "Special Songs & Covers ♡": [
+      {
+        "id": "special-3y743h28quI",
+        "name": "BEOMGYU’s 'I Love You' (Original Song: Yutaka Ozaki)",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2026-01-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-xR5_PVZgaOs",
+        "name": "HUENINGKAI's 'Only Thing I Ever Get For Christmas' (Original Song: Justin Bieber)",
+        "ko": "",
+        "track": 2,
+        "isTitle": false,
+        "date": "2025-12-22",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-gf1p0ASBVNA",
+        "name": "SOOBIN's 나의 봄의 이유 (Original Song: Paul Kim)",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2025-05-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-p_KgZkvdFYk",
+        "name": "BEOMGYU’s Sukidakara (Original Song: Yuika)",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2024-05-08",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-lomg3JLjIQc",
+        "name": "SOOBIN's 숲 (Original Song: 최유리)",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2024-02-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-11U47EtaPgY",
+        "name": "BEOMGYU's you! (Original Song: LANY)",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2022-11-16",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-SIr1EJLyZ20",
+        "name": "BEOMGYU's Wonder (Original Song: ADOY)",
+        "ko": "",
+        "track": 7,
+        "isTitle": false,
+        "date": "2022-03-12",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-vB80JBXETMk",
+        "name": "HUENINGKAI's Sk8er Boi (Original Song: Avril Lavigne)",
+        "ko": "",
+        "track": 8,
+        "isTitle": false,
+        "date": "2022-02-19",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-b7zvnLaF5XM",
+        "name": "TAEHYUN's Let me (Original Song: ZAYN)",
+        "ko": "",
+        "track": 9,
+        "isTitle": false,
+        "date": "2021-07-08",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-DOxLgW2dJAs",
+        "name": "HUENINGKAI's Youngblood (Original Song: 5 Seconds of Summer)",
+        "ko": "",
+        "track": 10,
+        "isTitle": false,
+        "date": "2021-04-14",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-NJz6MoMsOGo",
+        "name": "Sriracha' (Original Song: Marteen)",
+        "ko": "",
+        "track": 11,
+        "isTitle": false,
+        "date": "2021-02-25",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-xOHmc7htijg",
+        "name": "TAEHYUN's Over And Over Again (Original Song: Nathan Sykes)",
+        "ko": "",
+        "track": 12,
+        "isTitle": false,
+        "date": "2019-08-27",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-kM2_vDdpM7Q",
+        "name": "In My Blood' (Original Song: Shawn Mendes)",
+        "ko": "",
+        "track": 13,
+        "isTitle": false,
+        "date": "2020-03-13",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "special-zyfUmUg0_T8",
+        "name": "F2020' (Original Song: Avenue Beat)",
+        "ko": "",
+        "track": 14,
+        "isTitle": false,
+        "date": "2020-12-30",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ]
   }
 }

@@ -78,7 +78,7 @@ const oldGo444=go,oldOpen444=openSong;
 go=function(p){save444();oldGo444(p);window.scrollTo(0,0);push444();};
 openSong=function(id,t){if(!songs.concat(variants457,catalogPlaceholders48310).some(s=>s.id===id))return;save444();oldOpen444(id,t);push444();};
 function chooseAlbum444(i){save444();albumDetail=albumChoices[i].name;selected=null;render();window.scrollTo(0,0);push444();}
-function tab444(t){if(t===tab)return;save444();if(videoId(selected?.audioUrl)){tab=t;render();}else setTab(t);push444();}
+function tab444(t){if(t===tab)return;save444();if(videoId(selected?.audioUrl)){tab=t;render();}else setTab(t);save444();}
 function back444(isAlbum){if(navEnabled444&&depth444>0){history.back();return;}if(isAlbum)albumDetail=null;else selected=null;render();window.scrollTo(0,0);save444();}
 function init444(){if(!navEnabled444){render();return;}history.scrollRestoration='manual';const p=new URLSearchParams(location.hash.slice(1));const st=history.state?.hlw444?history.state:{page:p.get('page')||'首頁',detail:p.get('album'),song:p.get('song'),tab:p.get('tab'),depth:0};restore444(st);history.replaceState(snapshot444(),'',url444(snapshot444()));window.addEventListener('popstate',e=>restore444(e.state?.hlw444?e.state:{page:'首頁'}));window.addEventListener('scroll',()=>{if(!restoring444)save444();},{passive:true});main.addEventListener('input',()=>save444());main.addEventListener('change',()=>save444());}
 
@@ -104,7 +104,7 @@ function premiumBrowser4103(b,k){b.closest('details').querySelector('.premiumHel
 function premiumOpen4103(){if(!site44.premiumEnabled4103||document.getElementById('premium4103'))return;const d=document.createElement('dialog');d.id='premium4103';d.style.cssText='width:min(92vw,560px);max-height:85vh;overflow:auto;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:18px;box-sizing:border-box';d.innerHTML=premiumGuide4103()+'<p><label><input type="checkbox" id="premiumRemember4103"> 不再自動顯示此提醒</label></p><button style="width:100%" id="premiumClose4103">我知道了 ♡</button>';document.body.append(d);d.addEventListener('close',()=>d.remove());d.querySelector('#premiumClose4103').onclick=()=>{if(d.querySelector('#premiumRemember4103').checked&&!window.__previewData){try{localStorage.setItem('hlw-premium-dismiss4103','1')}catch(e){}}d.close()};d.showModal();premiumSeen4103=true;}
 const premiumRender4103=render;render=function(){premiumRender4103();if(!site44.premiumEnabled4103)return;if(page==='公告'&&!selected)main.insertAdjacentHTML('beforeend',premiumGuide4103());if(selected&&selected.video){const v=document.getElementById('video496');if(v){const b=document.createElement('button');b.textContent='Premium 播放設定 ♡';b.type='button';b.onclick=premiumOpen4103;v.append(b);}let dismissed=false;try{dismissed=!window.__previewData&&localStorage.getItem('hlw-premium-dismiss4103')==='1'}catch(e){}if(site44.premiumPopup4103&&!premiumSeen4103&&!dismissed)premiumOpen4103();}};
 
-// V4.10.8.1: visitor preferences, isolated from private preview.
+// V4.10.8.2: visitor preferences, isolated from private preview.
 const prefsKey4108='hlw-preferences4108';
 const persist4108=!window.__previewData&&window.top===window.self;
 const filterPages4108=['首頁','歌曲翻譯','應援法','我的收藏'];

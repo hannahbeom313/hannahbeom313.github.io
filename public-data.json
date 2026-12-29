@@ -17086,6 +17086,61 @@
       "name": "Special Songs & Covers ♡",
       "date": "",
       "cover": ""
+    },
+    {
+      "name": "MAGIC HOUR",
+      "date": "2020-01-15",
+      "cover": "https://content-jp.umgi.net/products/ty/TYCT-30101_VWQ_extralarge.jpg?02022023022205"
+    },
+    {
+      "name": "DRAMA",
+      "date": "2020-08-19",
+      "cover": "https://content-jp.umgi.net/products/ty/TYCT-30113_bzf_extralarge.jpg?02022023022204"
+    },
+    {
+      "name": "STILL DREAMING",
+      "date": "2021-01-20",
+      "cover": "https://content-jp.umgi.net/products/ty/TYCT-69191_BMm_extralarge.jpg?23122020020052"
+    },
+    {
+      "name": "Chaotic Wonderland",
+      "date": "2021-11-10",
+      "cover": "https://content-jp.umgi.net/products/ty/TYCT-69218_byS_extralarge.jpg?17092021010106"
+    },
+    {
+      "name": "GOOD BOY GONE BAD",
+      "date": "2022-08-31",
+      "cover": "https://content-jp.umgi.net/products/ty/TYCT-39182_qvO_extralarge.jpg?18082022024022"
+    },
+    {
+      "name": "SWEET",
+      "date": "2023-07-05",
+      "cover": "https://content-jp.umgi.net/products/ty/TYCT-69267_jyY_extralarge.jpg?23052023020316"
+    },
+    {
+      "name": "誓い (CHIKAI)",
+      "date": "2024-07-03",
+      "cover": "https://content-jp.umgi.net/products/ty/TYCT-39234_bQl_extralarge.jpg?22052024040135"
+    },
+    {
+      "name": "Rise",
+      "date": "2025-04-07",
+      "cover": "https://content-jp.umgi.net/products/ur/UR1AS-00907_bPt_extralarge.jpg?06042025032618"
+    },
+    {
+      "name": "Step by Step",
+      "date": "2025-05-26",
+      "cover": "https://content-jp.umgi.net/products/ur/UR1AS-00923_vrx_extralarge.jpg?25052025031848"
+    },
+    {
+      "name": "Starkissed",
+      "date": "2025-10-22",
+      "cover": "https://content-jp.umgi.net/products/ty/TYCT-69364_hFC_extralarge.jpg?08092025020111"
+    },
+    {
+      "name": "セツナハナビ (Setsuna Hanabi)",
+      "date": "2026-08-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/db/3d/c5db3d19-6c35-e39d-261b-38b11acc8012/26UMGIM87034.rgb.jpg/600x600bb.jpg"
     }
   ],
   "memberships": [],
@@ -17790,10 +17845,10 @@
         "name": "Good Boy Gone Bad",
         "ko": "",
         "track": 2,
-        "isTitle": false,
+        "isTitle": true,
         "date": "2022-05-09",
-        "lang": "",
-        "hasFanchant": false
+        "lang": "韓文",
+        "hasFanchant": true
       },
       {
         "id": "thursdays-child-3",
@@ -17845,7 +17900,7 @@
         "isTitle": true,
         "date": "2023-01-27",
         "lang": "韓文",
-        "hasFanchant": false
+        "hasFanchant": true
       },
       {
         "id": "temptation-3",
@@ -18215,7 +18270,7 @@
         "isTitle": true,
         "date": "2026-04-13",
         "lang": "韓文",
-        "hasFanchant": false
+        "hasFanchant": true
       },
       {
         "id": "7th-year-3",
@@ -18575,7 +18630,7 @@
         "isTitle": true,
         "date": "2026-07-10",
         "lang": "韓文",
-        "hasFanchant": false
+        "hasFanchant": true
       },
       {
         "id": "no-labels-2-3",
@@ -18855,6 +18910,588 @@
         "isTitle": false,
         "date": "2020-12-30",
         "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "MAGIC HOUR": [
+      {
+        "id": "jp-magic-hour-1",
+        "name": "Run Away (Japanese Ver.)",
+        "ko": "9と4分の3番線で君を待つ",
+        "track": 1,
+        "isTitle": true,
+        "date": "2020-01-15",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-magic-hour-2",
+        "name": "CROWN (Japanese Ver.)",
+        "ko": "ある日、頭からツノが生えた",
+        "track": 2,
+        "isTitle": false,
+        "date": "2020-01-15",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-magic-hour-3",
+        "name": "Angel Or Devil (Japanese Ver.)",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2020-01-15",
+        "lang": "日文",
+        "hasFanchant": false
+      }
+    ],
+    "DRAMA": [
+      {
+        "id": "jp-drama-1",
+        "name": "Drama (Japanese Ver.)",
+        "ko": "",
+        "track": 1,
+        "isTitle": true,
+        "date": "2020-08-19",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-drama-2",
+        "name": "Everlasting Shine",
+        "ko": "永遠に光れ",
+        "track": 2,
+        "isTitle": false,
+        "date": "2020-08-19",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-drama-3",
+        "name": "Can't You See Me? (Japanese Ver.)",
+        "ko": "世界が燃えてしまった夜、僕たちは…",
+        "track": 3,
+        "isTitle": false,
+        "date": "2020-08-19",
+        "lang": "日文",
+        "hasFanchant": false
+      }
+    ],
+    "STILL DREAMING": [
+      {
+        "id": "jp-still-dreaming-1",
+        "name": "Intro : DREAMING",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2021-01-20",
+        "lang": "純音樂",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-still-dreaming-2",
+        "name": "Force",
+        "ko": "",
+        "track": 2,
+        "isTitle": false,
+        "date": "2021-01-20",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-still-dreaming-3",
+        "name": "Blue Hour (Japanese Ver.)",
+        "ko": "5時53分の空で見つけた君と僕",
+        "track": 3,
+        "isTitle": true,
+        "date": "2021-01-20",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-magic-hour-1",
+        "name": "Run Away (Japanese Ver.)",
+        "ko": "9と4分の3番線で君を待つ",
+        "track": 4,
+        "isTitle": false,
+        "date": "2020-01-15",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-magic-hour-2",
+        "name": "CROWN (Japanese Ver.)",
+        "ko": "ある日、頭からツノが生えた",
+        "track": 5,
+        "isTitle": false,
+        "date": "2020-01-15",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-magic-hour-3",
+        "name": "Angel Or Devil (Japanese Ver.)",
+        "ko": "",
+        "track": 6,
+        "isTitle": false,
+        "date": "2020-01-15",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-drama-1",
+        "name": "Drama (Japanese Ver.)",
+        "ko": "",
+        "track": 7,
+        "isTitle": false,
+        "date": "2020-08-19",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-drama-2",
+        "name": "Everlasting Shine",
+        "ko": "永遠に光れ",
+        "track": 8,
+        "isTitle": false,
+        "date": "2020-08-19",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-drama-3",
+        "name": "Can't You See Me? (Japanese Ver.)",
+        "ko": "世界が燃えてしまった夜、僕たちは…",
+        "track": 9,
+        "isTitle": false,
+        "date": "2020-08-19",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-still-dreaming-10",
+        "name": "Outro : STILL",
+        "ko": "",
+        "track": 10,
+        "isTitle": false,
+        "date": "2021-01-20",
+        "lang": "純音樂",
+        "hasFanchant": false
+      }
+    ],
+    "Chaotic Wonderland": [
+      {
+        "id": "jp-chaotic-wonderland-1",
+        "name": "0X1=LOVESONG (I Know I Love You) feat. Ikuta Lilas (Japanese Ver.)",
+        "ko": "",
+        "track": 1,
+        "isTitle": true,
+        "date": "2021-11-10",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-chaotic-wonderland-2",
+        "name": "Ito",
+        "ko": "",
+        "track": 2,
+        "isTitle": false,
+        "date": "2021-11-10",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-chaotic-wonderland-3",
+        "name": "MOA Diary (Dubaddu Wari Wari) (Japanese Ver.)",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2021-11-10",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-3",
+        "name": "Magic",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      }
+    ],
+    "GOOD BOY GONE BAD": [
+      {
+        "id": "jp-good-boy-gone-bad-1",
+        "name": "Good Boy Gone Bad (Japanese Ver.)",
+        "ko": "",
+        "track": 1,
+        "isTitle": true,
+        "date": "2022-08-31",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-good-boy-gone-bad-2",
+        "name": "Ring",
+        "ko": "君じゃない誰かの愛し方",
+        "track": 2,
+        "isTitle": false,
+        "date": "2022-08-31",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-good-boy-gone-bad-3",
+        "name": "Hitori no Yoru",
+        "ko": "ひとりの夜",
+        "track": 3,
+        "isTitle": false,
+        "date": "2022-08-31",
+        "lang": "日文",
+        "hasFanchant": false
+      }
+    ],
+    "SWEET": [
+      {
+        "id": "jp-sweet-1",
+        "name": "Intro : FLOATING",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2023-07-05",
+        "lang": "純音樂",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-sweet-2",
+        "name": "Hydrangea Love",
+        "ko": "紫陽花のような恋",
+        "track": 2,
+        "isTitle": false,
+        "date": "2023-07-05",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-sweet-3",
+        "name": "Sugar Rush Ride (Japanese Ver.)",
+        "ko": "",
+        "track": 3,
+        "isTitle": true,
+        "date": "2023-07-05",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-chaotic-wonderland-1",
+        "name": "0X1=LOVESONG (I Know I Love You) feat. Ikuta Lilas (Japanese Ver.)",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2021-11-10",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-chaotic-wonderland-2",
+        "name": "Ito",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2021-11-10",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-good-boy-gone-bad-2",
+        "name": "Ring",
+        "ko": "君じゃない誰かの愛し方",
+        "track": 6,
+        "isTitle": false,
+        "date": "2022-08-31",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "freeze-3",
+        "name": "Magic",
+        "ko": "",
+        "track": 7,
+        "isTitle": false,
+        "date": "2021-05-31",
+        "lang": "",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-good-boy-gone-bad-1",
+        "name": "Good Boy Gone Bad (Japanese Ver.)",
+        "ko": "",
+        "track": 8,
+        "isTitle": false,
+        "date": "2022-08-31",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-good-boy-gone-bad-3",
+        "name": "Hitori no Yoru",
+        "ko": "ひとりの夜",
+        "track": 9,
+        "isTitle": false,
+        "date": "2022-08-31",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-chaotic-wonderland-3",
+        "name": "MOA Diary (Dubaddu Wari Wari) (Japanese Ver.)",
+        "ko": "",
+        "track": 10,
+        "isTitle": false,
+        "date": "2021-11-10",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-sweet-11",
+        "name": "Ring (Unplugged Ver.)",
+        "ko": "君じゃない誰かの愛し方 (Unplugged Ver.)",
+        "track": 11,
+        "isTitle": false,
+        "date": "2023-07-05",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-sweet-12",
+        "name": "Outro : FALLING",
+        "ko": "",
+        "track": 12,
+        "isTitle": false,
+        "date": "2023-07-05",
+        "lang": "純音樂",
+        "hasFanchant": false
+      }
+    ],
+    "誓い (CHIKAI)": [
+      {
+        "id": "jp-chikai-1",
+        "name": "We'll Never Change",
+        "ko": "ひとつの誓い",
+        "track": 1,
+        "isTitle": true,
+        "date": "2024-07-03",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-chikai-2",
+        "name": "Deja Vu (Japanese Ver.)",
+        "ko": "",
+        "track": 2,
+        "isTitle": false,
+        "date": "2024-07-03",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-chikai-3",
+        "name": "Kitto Zutto",
+        "ko": "きっとずっと",
+        "track": 3,
+        "isTitle": false,
+        "date": "2024-07-03",
+        "lang": "日文",
+        "hasFanchant": false
+      }
+    ],
+    "Rise": [
+      {
+        "id": "jp-rise-1",
+        "name": "Rise",
+        "ko": "",
+        "track": 1,
+        "isTitle": true,
+        "date": "2025-04-07",
+        "lang": "英文",
+        "hasFanchant": false
+      }
+    ],
+    "Step by Step": [
+      {
+        "id": "jp-step-by-step-1",
+        "name": "Step by Step",
+        "ko": "",
+        "track": 1,
+        "isTitle": true,
+        "date": "2025-05-26",
+        "lang": "日文",
+        "hasFanchant": false
+      }
+    ],
+    "Starkissed": [
+      {
+        "id": "jp-starkissed-1",
+        "name": "Intro : SPARK",
+        "ko": "",
+        "track": 1,
+        "isTitle": false,
+        "date": "2025-10-22",
+        "lang": "純音樂",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-starkissed-2",
+        "name": "Can't Stop",
+        "ko": "",
+        "track": 2,
+        "isTitle": true,
+        "date": "2025-10-22",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-starkissed-3",
+        "name": "Beautiful Strangers (Japanese Ver.)",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2025-10-22",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-starkissed-4",
+        "name": "Where Do You Go?",
+        "ko": "",
+        "track": 4,
+        "isTitle": false,
+        "date": "2025-10-22",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-chikai-2",
+        "name": "Deja Vu (Japanese Ver.)",
+        "ko": "",
+        "track": 5,
+        "isTitle": false,
+        "date": "2024-07-03",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-chikai-1",
+        "name": "We'll Never Change",
+        "ko": "ひとつの誓い",
+        "track": 6,
+        "isTitle": false,
+        "date": "2024-07-03",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-starkissed-7",
+        "name": "SSS (Sending Secret Signals)",
+        "ko": "",
+        "track": 7,
+        "isTitle": false,
+        "date": "2025-10-22",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-chikai-3",
+        "name": "Kitto Zutto",
+        "ko": "きっとずっと",
+        "track": 8,
+        "isTitle": false,
+        "date": "2024-07-03",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-step-by-step-1",
+        "name": "Step by Step",
+        "ko": "",
+        "track": 9,
+        "isTitle": false,
+        "date": "2025-05-26",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-rise-1",
+        "name": "Rise",
+        "ko": "",
+        "track": 10,
+        "isTitle": false,
+        "date": "2025-04-07",
+        "lang": "英文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-starkissed-11",
+        "name": "Song of the Stars (Japanese Ver.)",
+        "ko": "星の詩",
+        "track": 11,
+        "isTitle": false,
+        "date": "2025-10-22",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-starkissed-12",
+        "name": "Outro : GLOW",
+        "ko": "",
+        "track": 12,
+        "isTitle": false,
+        "date": "2025-10-22",
+        "lang": "純音樂",
+        "hasFanchant": false
+      }
+    ],
+    "セツナハナビ (Setsuna Hanabi)": [
+      {
+        "id": "jp-setsuna-hanabi-1",
+        "name": "Setsuna Hanabi",
+        "ko": "セツナハナビ",
+        "track": 1,
+        "isTitle": true,
+        "date": "2026-08-19",
+        "lang": "日文",
+        "hasFanchant": true
+      },
+      {
+        "id": "jp-setsuna-hanabi-2",
+        "name": "Silence",
+        "ko": "",
+        "track": 2,
+        "isTitle": false,
+        "date": "2026-08-19",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-setsuna-hanabi-3",
+        "name": "Nice to Meet Ya",
+        "ko": "",
+        "track": 3,
+        "isTitle": false,
+        "date": "2026-08-19",
+        "lang": "日文",
+        "hasFanchant": false
+      },
+      {
+        "id": "jp-setsuna-hanabi-4",
+        "name": "Setsuna Hanabi (Natsuyoi Ver.)",
+        "ko": "セツナハナビ (夏宵 Ver.)",
+        "track": 4,
+        "isTitle": false,
+        "date": "2026-08-19",
+        "lang": "日文",
         "hasFanchant": false
       }
     ]
